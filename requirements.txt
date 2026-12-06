@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+scipy
+plotly
+plyfile
+fpdf2
+pillow
